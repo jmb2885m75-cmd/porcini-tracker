@@ -2,7 +2,7 @@
   "locations": {
     "Location 1": {
       "pending_rescore": [],
-      "last_sync_date": "2026-12-11",
+      "last_sync_date": "2026-12-12",
       "daily_records": [
         {
           "date": "2016-10-11",
@@ -44514,14 +44514,14 @@
         },
         {
           "date": "2026-12-07",
-          "source": "forecast",
-          "precipitation_sum": 0.0,
-          "temperature_2m_max": 1.2,
-          "temperature_2m_min": -1.4,
+          "source": "archive",
+          "precipitation_sum": 0.1,
+          "temperature_2m_max": 1.0,
+          "temperature_2m_min": -0.9,
           "soil_temperature_0_to_7cm_mean": 0.2,
-          "relative_humidity_2m_mean": 97,
+          "relative_humidity_2m_mean": 95,
           "soil_moisture_0_to_7cm_mean": 0.358,
-          "precip_peak_2h_mm": 0.0,
+          "precip_peak_2h_mm": 0.1,
           "precip_peak_basis": "hourly"
         },
         {
@@ -44575,13 +44575,13 @@
         {
           "date": "2026-12-12",
           "source": "forecast",
-          "precipitation_sum": 1.8,
+          "precipitation_sum": 1.7,
           "temperature_2m_max": 2.3,
-          "temperature_2m_min": -0.4,
+          "temperature_2m_min": -0.2,
           "soil_temperature_0_to_7cm_mean": 1.5,
           "relative_humidity_2m_mean": 89,
           "soil_moisture_0_to_7cm_mean": 0.41,
-          "precip_peak_2h_mm": 1.5,
+          "precip_peak_2h_mm": 1.4,
           "precip_peak_basis": "hourly"
         },
         {
@@ -44643,9 +44643,21 @@
           "soil_moisture_0_to_7cm_mean": 0.391,
           "precip_peak_2h_mm": 0.0,
           "precip_peak_basis": "hourly"
+        },
+        {
+          "date": "2026-12-18",
+          "source": "forecast",
+          "precipitation_sum": 5.9,
+          "temperature_2m_max": 6.1,
+          "temperature_2m_min": 4.4,
+          "soil_temperature_0_to_7cm_mean": 4.9,
+          "relative_humidity_2m_mean": 96,
+          "soil_moisture_0_to_7cm_mean": 0.384,
+          "precip_peak_2h_mm": 2.0,
+          "precip_peak_basis": "hourly"
         }
       ],
-      "record_count": 3720,
+      "record_count": 3721,
       "merge_policy": "archive replaces forecast for the same date; forecast-only dates are kept; newer forecast replaces older forecast",
       "daily_scores": {
         "2016-10-11": {
@@ -74963,7 +74975,7 @@
           "score": 0,
           "status": "❄️ Season terminated by frost",
           "quality": "",
-          "source": "forecast"
+          "source": "archive"
         },
         "2026-12-08": {
           "score": 0,
@@ -75031,6 +75043,12 @@
           "status": "❌ Outside mushroom season",
           "quality": "",
           "source": "forecast"
+        },
+        "2026-12-18": {
+          "score": 0,
+          "status": "❌ Outside mushroom season",
+          "quality": "",
+          "source": "forecast"
         }
       },
       "scores_signature": "20:879125484b21",
@@ -75085,7 +75103,7 @@
     },
     "Location 2": {
       "pending_rescore": [],
-      "last_sync_date": "2026-12-11",
+      "last_sync_date": "2026-12-12",
       "daily_records": [
         {
           "date": "2016-10-11",
@@ -119597,14 +119615,14 @@
         },
         {
           "date": "2026-12-07",
-          "source": "forecast",
-          "precipitation_sum": 0.0,
-          "temperature_2m_max": 1.2,
-          "temperature_2m_min": -2.2,
+          "source": "archive",
+          "precipitation_sum": 0.3,
+          "temperature_2m_max": 1.0,
+          "temperature_2m_min": -1.1,
           "soil_temperature_0_to_7cm_mean": -0.0,
-          "relative_humidity_2m_mean": 97,
+          "relative_humidity_2m_mean": 96,
           "soil_moisture_0_to_7cm_mean": 0.307,
-          "precip_peak_2h_mm": 0.0,
+          "precip_peak_2h_mm": 0.3,
           "precip_peak_basis": "hourly"
         },
         {
@@ -119658,19 +119676,19 @@
         {
           "date": "2026-12-12",
           "source": "forecast",
-          "precipitation_sum": 1.7,
+          "precipitation_sum": 1.5,
           "temperature_2m_max": 3.0,
-          "temperature_2m_min": -1.3,
+          "temperature_2m_min": -1.2,
           "soil_temperature_0_to_7cm_mean": 2.0,
           "relative_humidity_2m_mean": 91,
           "soil_moisture_0_to_7cm_mean": 0.386,
-          "precip_peak_2h_mm": 1.3,
+          "precip_peak_2h_mm": 1.0,
           "precip_peak_basis": "hourly"
         },
         {
           "date": "2026-12-13",
           "source": "forecast",
-          "precipitation_sum": 12.2,
+          "precipitation_sum": 12.25,
           "temperature_2m_max": 4.5,
           "temperature_2m_min": 0.0,
           "soil_temperature_0_to_7cm_mean": 2.4,
@@ -119726,9 +119744,21 @@
           "soil_moisture_0_to_7cm_mean": 0.38,
           "precip_peak_2h_mm": 0.0,
           "precip_peak_basis": "hourly"
+        },
+        {
+          "date": "2026-12-18",
+          "source": "forecast",
+          "precipitation_sum": 6.2,
+          "temperature_2m_max": 6.3,
+          "temperature_2m_min": 4.8,
+          "soil_temperature_0_to_7cm_mean": 4.9,
+          "relative_humidity_2m_mean": 97,
+          "soil_moisture_0_to_7cm_mean": 0.371,
+          "precip_peak_2h_mm": 3.0,
+          "precip_peak_basis": "hourly"
         }
       ],
-      "record_count": 3720,
+      "record_count": 3721,
       "merge_policy": "archive replaces forecast for the same date; forecast-only dates are kept; newer forecast replaces older forecast",
       "daily_scores": {
         "2016-10-11": {
@@ -150095,7 +150125,7 @@
           "score": 0,
           "status": "❄️ Season terminated by frost",
           "quality": "",
-          "source": "forecast"
+          "source": "archive"
         },
         "2026-12-08": {
           "score": 0,
@@ -150111,9 +150141,16 @@
         },
         "2026-12-10": {
           "score": 0,
-          "status": "❄️ Season terminated by frost",
+          "status": "⚠️ Watch closely",
           "quality": "",
-          "source": "forecast"
+          "source": "forecast",
+          "factors": [
+            9,
+            4,
+            -13,
+            0,
+            0
+          ]
         },
         "2026-12-11": {
           "score": 0,
@@ -150152,6 +150189,12 @@
           "source": "forecast"
         },
         "2026-12-17": {
+          "score": 0,
+          "status": "❌ Outside mushroom season",
+          "quality": "",
+          "source": "forecast"
+        },
+        "2026-12-18": {
           "score": 0,
           "status": "❌ Outside mushroom season",
           "quality": "",
@@ -150207,71 +150250,6 @@
   },
   "schema_version": 3,
   "forecast_snapshots": [
-    {
-      "run_date": "2026-11-07",
-      "scores": {
-        "Location 1": [
-          [
-            "2026-11-07",
-            40
-          ],
-          [
-            "2026-11-08",
-            37
-          ],
-          [
-            "2026-11-09",
-            33
-          ],
-          [
-            "2026-11-10",
-            30
-          ],
-          [
-            "2026-11-11",
-            24
-          ],
-          [
-            "2026-11-12",
-            22
-          ],
-          [
-            "2026-11-13",
-            19
-          ]
-        ],
-        "Location 2": [
-          [
-            "2026-11-07",
-            37
-          ],
-          [
-            "2026-11-08",
-            35
-          ],
-          [
-            "2026-11-09",
-            32
-          ],
-          [
-            "2026-11-10",
-            33
-          ],
-          [
-            "2026-11-11",
-            27
-          ],
-          [
-            "2026-11-12",
-            26
-          ],
-          [
-            "2026-11-13",
-            26
-          ]
-        ]
-      }
-    },
     {
       "run_date": "2026-11-08",
       "scores": {
@@ -152156,11 +152134,76 @@
           ]
         ]
       }
+    },
+    {
+      "run_date": "2026-12-12",
+      "scores": {
+        "Location 1": [
+          [
+            "2026-12-12",
+            0
+          ],
+          [
+            "2026-12-13",
+            0
+          ],
+          [
+            "2026-12-14",
+            0
+          ],
+          [
+            "2026-12-15",
+            0
+          ],
+          [
+            "2026-12-16",
+            0
+          ],
+          [
+            "2026-12-17",
+            0
+          ],
+          [
+            "2026-12-18",
+            0
+          ]
+        ],
+        "Location 2": [
+          [
+            "2026-12-12",
+            0
+          ],
+          [
+            "2026-12-13",
+            0
+          ],
+          [
+            "2026-12-14",
+            0
+          ],
+          [
+            "2026-12-15",
+            0
+          ],
+          [
+            "2026-12-16",
+            0
+          ],
+          [
+            "2026-12-17",
+            0
+          ],
+          [
+            "2026-12-18",
+            0
+          ]
+        ]
+      }
     }
   ],
   "meta": {
-    "last_run_utc": "2026-12-11T22:38:18Z",
-    "last_run_mode": "final_confirmation",
+    "last_run_utc": "2026-12-12T00:05:24Z",
+    "last_run_mode": "default",
     "model_version": 20
   }
 }
